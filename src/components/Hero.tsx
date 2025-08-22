@@ -146,7 +146,7 @@ const Hero = () => {
               <span>START_GAME</span>
             </button>
             <a
-              href="/Srishti_Bhatt_Resume_Google.pdf"
+              href="###########"
               download
               className="group px-8 py-4 border-2 border-cyan-500 text-cyan-400 rounded-lg font-bold font-mono hover:bg-cyan-500 hover:text-black transition-all duration-300 flex items-center space-x-2 hover:shadow-lg hover:shadow-cyan-500/50"
             >
